@@ -123,6 +123,7 @@ Questions or issues? Reach out on Telegram: **[@NetraIR](https://t.me/NetraIR)**
 * [آموزش نصب و راه‌اندازی (۲)](https://youtu.be/JDDL-gwUkMc)
  
 ---
+.
 
 #### پشتیبانی
 
@@ -260,4 +261,4 @@ Made with ❤️ for a freer internet.
 ---
 > UI Idea inspired by [BPB-Worker-Panel](https://github.com/bia-pain-bache/BPB-Worker-Panel).
 >
-> 
+> hi.
